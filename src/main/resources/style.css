@@ -1,0 +1,43 @@
+.root {
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.button {
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 5, 0, 0, 2);
+}
+
+.button:hover {
+    -fx-background-color: #c0392b !important;
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+.button:pressed {
+    -fx-background-color: #a93226 !important;
+    -fx-scale-x: 0.98;
+    -fx-scale-y: 0.98;
+}
+
+.slider .track {
+    -fx-background-color: #7f8c8d;
+}
+
+.slider .thumb {
+    -fx-background-color: #e74c3c;
+    -fx-pref-height: 15;
+    -fx-pref-width: 15;
+}
+
+.slider .thumb:hover {
+    -fx-background-color: #c0392b;
+}
+
+.label {
+    -fx-font-weight: bold;
+}
+
+.separator .line {
+    -fx-background-color: #7f8c8d;
+    -fx-pref-height: 1;
+}
